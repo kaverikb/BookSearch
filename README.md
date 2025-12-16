@@ -1,4 +1,4 @@
-# Gutenberg Books API
+# Book Search API
 
 A REST API to search and filter books from Project Gutenberg.
 
